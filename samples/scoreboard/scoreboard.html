@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Long Tail scoreboard</title>
+<style>
+:root {
+  --paper: #f3efe4;
+  --ink: #1d1a16;
+  --muted: #5e574c;
+  --line: #d9d0c1;
+  --card: #fffdf8;
+  --ready: #1f6b45;
+  --ready-bg: #e5f2ea;
+  --block: #8d2f2a;
+  --block-bg: #f8e8e4;
+  --differ: #8a5a12;
+  --differ-bg: #f8efd8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.5 Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+}
+main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+header.page { border-bottom: 1px solid var(--ink); padding-bottom: 16px; margin-bottom: 24px; }
+.kicker {
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+h1 { font-size: 40px; line-height: 1.05; font-weight: 600; margin: 0 0 8px; }
+h2 { font-size: 26px; margin: 0 0 8px; }
+h3 { font-size: 16px; margin: 18px 0 6px; letter-spacing: 0.04em; text-transform: uppercase; }
+.lede { font-size: 18px; margin: 0; }
+.meta, .note, footer, td, th { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: 13px; }
+.meta, .hash, .memo { overflow-wrap: anywhere; }
+.meta { color: var(--muted); }
+.counts { display: flex; gap: 12px; flex-wrap: wrap; margin: 18px 0; }
+.stamp {
+  display: inline-block;
+  padding: 4px 8px;
+  border: 1px solid currentColor;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+}
+.stamp.ready { color: var(--ready); background: var(--ready-bg); }
+.stamp.block { color: var(--block); background: var(--block-bg); }
+article.case {
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: 18px 18px 8px;
+  margin: 0 0 16px;
+}
+ul { margin: 6px 0 12px; padding-left: 18px; }
+.table-scroll { overflow-x: auto; max-width: 100%; margin: 8px 0 14px; }
+table { width: max-content; min-width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; white-space: nowrap; }
+tr.differ td { background: var(--differ-bg); color: var(--differ); }
+.memo { font-size: 17px; }
+.hash { word-break: break-all; color: var(--muted); }
+.caveat, .banner {
+  border-left: 3px solid var(--ink);
+  padding: 8px 12px;
+  margin: 16px 0;
+}
+footer { margin-top: 28px; color: var(--muted); }
+a { color: inherit; }
+@media (max-width: 640px) {
+  h1 { font-size: 32px; }
+  main { padding: 20px 14px 48px; }
+  article.case { padding: 14px 12px 4px; }
+}
+</style></head><body><main>
+<p class="kicker">Long Tail Verdict · scoreboard</p>
+<h1>Hit / miss, after the fact</h1>
+<p class="caveat">This scoreboard is a small sample. It is not a trading record and it is not evidence of an edge. READY_FOR_REVIEW is not a recommendation to trade.</p>
+<p>Logged verdicts 6. Not due 1. Unique later readings 5. Scored 4. Hits 2. Misses 2. Unscored 1.</p>
+<p>A hit is a BLOCK whose price or reserve later collapsed, or a READY_FOR_REVIEW whose price and reserve both held. A miss is the opposite. Collapse means price or reserve fell to 20 percent or less of the logged value. Held means both stayed at 50 percent or more. One later quote can fill every horizon that is already due; the headline counts that reading once.</p>
+<div class="table-scroll"><table><thead><tr><th>Horizon</th><th>Hit</th><th>Miss</th><th>Unscored</th><th>Not filled</th></tr></thead><tbody>
+<tr><td>h24</td><td>2</td><td>2</td><td>1</td><td>0</td></tr>
+<tr><td>h72</td><td>2</td><td>1</td><td>1</td><td>0</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>DROP</strong> <span class="stamp block">BLOCK</span> logged 2026-12-02T00:00:00Z, price 1.00, reserve 10000<ul>
+<li>h24: collapse / hit, price 0.10, reserve 1000, age hours 84.00</li>
+<li>h72: collapse / hit, price 0.10, reserve 1000, age hours 84.00</li>
+</ul></li>
+<li><strong>STAY</strong> <span class="stamp block">BLOCK</span> logged 2026-12-02T00:00:00Z, price 1.00, reserve 10000<ul>
+<li>h24: held / miss, price 0.90, reserve 9000, age hours 84.00</li>
+<li>h72: held / miss, price 0.90, reserve 9000, age hours 84.00</li>
+</ul></li>
+<li><strong>STEADY</strong> <span class="stamp ready">READY_FOR_REVIEW</span> logged 2026-12-02T00:00:00Z, price 1.00, reserve 10000<ul>
+<li>h24: held / hit, price 0.95, reserve 11000, age hours 84.00</li>
+<li>h72: held / hit, price 0.95, reserve 11000, age hours 84.00</li>
+</ul></li>
+<li><strong>FADE</strong> <span class="stamp ready">READY_FOR_REVIEW</span> logged 2026-12-04T00:00:00Z, price 1.00, reserve 8000<ul>
+<li>h24: collapse / miss, price 0.05, reserve 500, age hours 36.00</li>
+</ul></li>
+<li><strong>FRESH</strong> <span class="stamp ready">READY_FOR_REVIEW</span> logged 2026-12-05T10:00:00Z, price 1.00, reserve 9000<ul>
+<li>no later reading</li>
+</ul></li>
+<li><strong>GONE</strong> <span class="stamp block">BLOCK</span> logged 2026-12-02T00:00:00Z, price 1.00, reserve 7000<ul>
+<li>h24: unknown / unscored, price unknown, reserve unknown, age hours 84.00</li>
+<li>h72: unknown / unscored, price unknown, reserve unknown, age hours 84.00</li>
+</ul></li>
+</ul>
+<footer>Data by CoinGecko — <a href="https://www.coingecko.com/">https://www.coingecko.com/</a></footer>
+</main></body></html>

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "longtail-verdict"
+version = "0.1.0"
+description = "Read-only research agent for brand-new Solana pools. Verdicts are READY_FOR_REVIEW or BLOCK."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+longtail-verdict = "longtail_verdict.cli:main"
+
+[tool.setuptools]
+packages = ["longtail_verdict", "longtail_verdict.fixtures", "paperdesk"]
+
+[tool.setuptools.package-dir]
+paperdesk = "vendor/paperdesk"
+
+[tool.setuptools.package-data]
+longtail_verdict = ["fixtures/*"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "vendor"]
+testpaths = ["tests"]

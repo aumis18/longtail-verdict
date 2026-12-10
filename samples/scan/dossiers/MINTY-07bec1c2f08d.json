@@ -1,0 +1,422 @@
+{
+  "content_sha256": "07bec1c2f08d61cb61acc4a84a31950030c5a57f82744f696ffbefa245c5a2b6",
+  "disagreements": [
+    {
+      "coingecko": "6",
+      "field": "decimals",
+      "onchain": "6",
+      "right_source": "solana_rpc",
+      "status": "agree"
+    },
+    {
+      "coingecko": "1000000000",
+      "comparison": "relative",
+      "field": "supply_ui",
+      "onchain": "1000000000",
+      "right_source": "solana_rpc",
+      "status": "agree",
+      "tolerance": "0.01"
+    },
+    {
+      "coingecko": "active",
+      "field": "mint_authority",
+      "onchain": "active",
+      "right_source": "solana_rpc",
+      "status": "agree"
+    },
+    {
+      "coingecko": "revoked",
+      "field": "freeze_authority",
+      "onchain": "revoked",
+      "right_source": "solana_rpc",
+      "status": "agree"
+    },
+    {
+      "coingecko": null,
+      "field": "top_holder_pct",
+      "onchain": "44.00",
+      "right_source": "solana_rpc",
+      "status": "incomplete"
+    }
+  ],
+  "evidence": [
+    {
+      "error": null,
+      "id": "ev-cg-discovery",
+      "kind": "new_pool",
+      "ok": true,
+      "payload": {
+        "dex": "pump-fun",
+        "fdv_usd": "800000",
+        "mint": "MintkeyMint111111111111111111111111111111",
+        "name": "Mintkey",
+        "pool_address": "MintkeyPool111111111111111111111111111111",
+        "pool_created_at": "2026-12-05T03:16:46Z",
+        "price_usd": "0.0008",
+        "quote_mint": "So11111111111111111111111111111111111111112",
+        "quote_symbol": "SOL",
+        "reserve_usd": "932.54",
+        "source": "geckoterminal",
+        "symbol": "MINTY",
+        "volume_usd_h24": "410.2"
+      },
+      "retrieved_at": "2026-12-05T12:00:00Z",
+      "source": "coingecko"
+    },
+    {
+      "error": null,
+      "id": "ev-cg-pool",
+      "kind": "pool",
+      "ok": true,
+      "payload": {
+        "data": {
+          "attributes": {
+            "address": "MintkeyPool111111111111111111111111111111",
+            "base_token_price_usd": "0.0008",
+            "fdv_usd": "800000",
+            "name": "Mintkey / SOL",
+            "pool_created_at": "2026-12-05T03:16:46Z",
+            "reserve_in_usd": "932.54",
+            "volume_usd": {
+              "h24": "410.2"
+            }
+          },
+          "id": "solana_MintkeyPool111111111111111111111111111111",
+          "relationships": {
+            "base_token": {
+              "data": {
+                "id": "solana_MintkeyMint111111111111111111111111111111",
+                "type": "token"
+              }
+            },
+            "dex": {
+              "data": {
+                "id": "pump-fun",
+                "type": "dex"
+              }
+            },
+            "quote_token": {
+              "data": {
+                "id": "solana_So11111111111111111111111111111111111111112",
+                "type": "token"
+              }
+            }
+          },
+          "type": "pool"
+        },
+        "included": [
+          {
+            "attributes": {
+              "address": "MintkeyMint111111111111111111111111111111",
+              "decimals": 6,
+              "name": "Mintkey",
+              "symbol": "MINTY"
+            },
+            "id": "solana_MintkeyMint111111111111111111111111111111",
+            "type": "token"
+          },
+          {
+            "attributes": {
+              "address": "So11111111111111111111111111111111111111112",
+              "decimals": 9,
+              "name": "Wrapped SOL",
+              "symbol": "SOL"
+            },
+            "id": "solana_So11111111111111111111111111111111111111112",
+            "type": "token"
+          }
+        ]
+      },
+      "retrieved_at": "2026-12-05T12:00:00Z",
+      "source": "coingecko"
+    },
+    {
+      "error": null,
+      "id": "ev-cg-token",
+      "kind": "token",
+      "ok": true,
+      "payload": {
+        "data": {
+          "attributes": {
+            "address": "MintkeyMint111111111111111111111111111111",
+            "decimals": 6,
+            "fdv_usd": "800000",
+            "name": "Mintkey",
+            "normalized_total_supply": "1000000000",
+            "price_usd": "0.0008",
+            "symbol": "MINTY",
+            "total_supply": "1000000000000000"
+          },
+          "id": "solana_MintkeyMint111111111111111111111111111111",
+          "type": "token"
+        }
+      },
+      "retrieved_at": "2026-12-05T12:00:00Z",
+      "source": "coingecko"
+    },
+    {
+      "error": null,
+      "id": "ev-cg-info",
+      "kind": "token_info",
+      "ok": true,
+      "payload": {
+        "data": {
+          "attributes": {
+            "address": "MintkeyMint111111111111111111111111111111",
+            "decimals": 6,
+            "freeze_authority": "no",
+            "gt_score": "12.0",
+            "holders": {
+              "count": 18,
+              "distribution_percentage": null,
+              "last_updated": "2026-12-05T03:19:39Z"
+            },
+            "mint_authority": "yes",
+            "name": "Mintkey",
+            "symbol": "MINTY"
+          },
+          "id": "solana_MintkeyMint111111111111111111111111111111",
+          "type": "token"
+        }
+      },
+      "retrieved_at": "2026-12-05T12:00:00Z",
+      "source": "coingecko"
+    },
+    {
+      "error": "not requested: top holders are an Analyst-plan endpoint and this run uses the demo plan",
+      "id": "ev-cg-holders",
+      "kind": "top_holders",
+      "ok": false,
+      "payload": {
+        "reason": "not requested: top holders are an Analyst-plan endpoint and this run uses the demo plan",
+        "unavailable": true
+      },
+      "retrieved_at": "2026-12-05T12:00:00Z",
+      "source": "coingecko"
+    },
+    {
+      "error": null,
+      "id": "ev-rpc-mint",
+      "kind": "mint_account",
+      "ok": true,
+      "payload": {
+        "account_found": true,
+        "decimals": 6,
+        "error": null,
+        "freeze_authority": "revoked",
+        "freeze_authority_pubkey": null,
+        "initialized": true,
+        "mint_authority": "active",
+        "mint_authority_pubkey": "1111111111111111111111111111111111111111111111111111111111111111",
+        "ok": true,
+        "program": "spl-token",
+        "supply_raw": "1000000000000000",
+        "supply_ui": "1000000000"
+      },
+      "retrieved_at": "2026-12-05T12:00:00Z",
+      "source": "solana_rpc"
+    },
+    {
+      "error": null,
+      "id": "ev-rpc-holders",
+      "kind": "largest_accounts",
+      "ok": true,
+      "payload": {
+        "accounts": [
+          {
+            "address": "MintkeyWhale",
+            "amount_raw": "440000000000000",
+            "amount_ui": "440000000",
+            "pct": "44.00"
+          },
+          {
+            "address": "MintkeyHolder1",
+            "amount_raw": "5000000000000",
+            "amount_ui": "5000000",
+            "pct": "0.50"
+          },
+          {
+            "address": "MintkeyHolder2",
+            "amount_raw": "5000000000000",
+            "amount_ui": "5000000",
+            "pct": "0.50"
+          },
+          {
+            "address": "MintkeyHolder3",
+            "amount_raw": "5000000000000",
+            "amount_ui": "5000000",
+            "pct": "0.50"
+          },
+          {
+            "address": "MintkeyHolder4",
+            "amount_raw": "5000000000000",
+            "amount_ui": "5000000",
+            "pct": "0.50"
+          },
+          {
+            "address": "MintkeyHolder5",
+            "amount_raw": "5000000000000",
+            "amount_ui": "5000000",
+            "pct": "0.50"
+          },
+          {
+            "address": "MintkeyHolder6",
+            "amount_raw": "5000000000000",
+            "amount_ui": "5000000",
+            "pct": "0.50"
+          },
+          {
+            "address": "MintkeyHolder7",
+            "amount_raw": "5000000000000",
+            "amount_ui": "5000000",
+            "pct": "0.50"
+          },
+          {
+            "address": "MintkeyHolder8",
+            "amount_raw": "5000000000000",
+            "amount_ui": "5000000",
+            "pct": "0.50"
+          },
+          {
+            "address": "MintkeyHolder9",
+            "amount_raw": "5000000000000",
+            "amount_ui": "5000000",
+            "pct": "0.50"
+          }
+        ],
+        "error": null,
+        "holder_count_returned": 10,
+        "ok": true,
+        "top10_holder_pct": "48.50",
+        "top_holder_pct": "44.00"
+      },
+      "retrieved_at": "2026-12-05T12:00:00Z",
+      "source": "solana_rpc"
+    },
+    {
+      "error": "dexscreener_not_fetched",
+      "id": "ev-dex-pair",
+      "kind": "pair",
+      "ok": false,
+      "payload": {
+        "reason": "dexscreener_not_fetched",
+        "unavailable": true
+      },
+      "retrieved_at": "2026-12-05T12:00:00Z",
+      "source": "dexscreener"
+    },
+    {
+      "error": "rugcheck_not_fetched",
+      "id": "ev-rugcheck",
+      "kind": "report",
+      "ok": false,
+      "payload": {
+        "cluster_status": "unknown",
+        "danger_risks": [],
+        "error": "rugcheck_not_fetched",
+        "freeze_authority": "unknown",
+        "holder_source": "solana_rpc",
+        "insider_holders": null,
+        "insider_networks": null,
+        "mint_authority": "unknown",
+        "ok": false,
+        "rugged": null,
+        "score_normalised": null,
+        "warning_risks": []
+      },
+      "retrieved_at": "2026-12-05T12:00:00Z",
+      "source": "rugcheck"
+    }
+  ],
+  "facts": {
+    "attribution": "Data by CoinGecko \u2014 https://www.coingecko.com/",
+    "coingecko": {
+      "decimals": 6,
+      "fdv_usd": "800000",
+      "freeze_authority": "revoked",
+      "gt_score": "12.0",
+      "holders_count": 18,
+      "mint_authority": "active",
+      "price_source": "pool",
+      "price_usd": "0.0008",
+      "reserve_usd": "932.54",
+      "supply_ui": "1000000000",
+      "top_holder_pct": null,
+      "volume_usd_h24": "410.2"
+    },
+    "data_mode": "fixtures",
+    "dex": "pump-fun",
+    "display": {
+      "fdv_usd": "800000.00",
+      "price_usd": "0.000800",
+      "reserve_usd": "932.54",
+      "supply_coingecko": "1.00B",
+      "supply_onchain": "1.00B",
+      "top10_holder_pct": "48.50",
+      "top_holder_pct": "44.00",
+      "volume_usd_h24": "410.20"
+    },
+    "gates": {
+      "holder_pct_tolerance": "2",
+      "listing_price_rel_block": "0.25",
+      "max_top10_holder_pct": "50",
+      "max_top_holder_pct": "20",
+      "min_reserve_usd": "5000",
+      "supply_rel_tolerance": "0.01"
+    },
+    "listing_cross_check": {
+      "block_line": "0.25",
+      "coingecko_price_usd": "0.0008",
+      "dexscreener_price_usd": null,
+      "relative_gap": null,
+      "status": "incomplete"
+    },
+    "mint": "MintkeyMint111111111111111111111111111111",
+    "name": "Mintkey",
+    "network": "solana",
+    "onchain": {
+      "account_found": true,
+      "decimals": 6,
+      "error": null,
+      "freeze_authority": "revoked",
+      "freeze_authority_pubkey": null,
+      "holder_count_returned": 10,
+      "holder_error": null,
+      "holder_source": "solana_rpc",
+      "initialized": true,
+      "mint_authority": "active",
+      "mint_authority_pubkey": "1111111111111111111111111111111111111111111111111111111111111111",
+      "program": "spl-token",
+      "supply_raw": "1000000000000000",
+      "supply_ui": "1000000000",
+      "top10_holder_pct": "48.50",
+      "top_holder_pct": "44.00"
+    },
+    "pool_address": "MintkeyPool111111111111111111111111111111",
+    "pool_created_at": "2026-12-05T03:16:46Z",
+    "quote_symbol": "SOL",
+    "rugcheck": {
+      "cluster_status": "unknown",
+      "danger_risks": [],
+      "error": "rugcheck_not_fetched",
+      "freeze_authority": "unknown",
+      "insider_holders": null,
+      "insider_networks": null,
+      "mint_authority": "unknown",
+      "ok": false,
+      "rugged": null,
+      "score_normalised": null,
+      "warning_risks": []
+    },
+    "symbol": "MINTY"
+  },
+  "frozen_at": "2026-12-05T12:00:00Z",
+  "schema": "longtail-verdict.dossier.v1",
+  "subject": {
+    "mint": "MintkeyMint111111111111111111111111111111",
+    "name": "Mintkey",
+    "network": "solana",
+    "pool_address": "MintkeyPool111111111111111111111111111111",
+    "symbol": "MINTY"
+  }
+}

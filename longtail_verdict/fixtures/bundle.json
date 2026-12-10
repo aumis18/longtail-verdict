@@ -1,0 +1,814 @@
+{
+  "new_pools": {
+    "data": [
+      {
+        "id": "solana_NorthPool11111111111111111111111111111111",
+        "type": "pool",
+        "attributes": {
+          "address": "NorthPool11111111111111111111111111111111",
+          "name": "Northstar / SOL",
+          "pool_created_at": "2026-12-05T03:16:46Z",
+          "base_token_price_usd": "0.0025",
+          "reserve_in_usd": "18420.55",
+          "fdv_usd": "2500000",
+          "volume_usd": {
+            "h24": "42000.5"
+          }
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_NorthMint11111111111111111111111111111111",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "raydium",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_MintkeyPool111111111111111111111111111111",
+        "type": "pool",
+        "attributes": {
+          "address": "MintkeyPool111111111111111111111111111111",
+          "name": "Mintkey / SOL",
+          "pool_created_at": "2026-12-05T03:16:46Z",
+          "base_token_price_usd": "0.0008",
+          "reserve_in_usd": "932.54",
+          "fdv_usd": "800000",
+          "volume_usd": {
+            "h24": "410.2"
+          }
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_MintkeyMint111111111111111111111111111111",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "pump-fun",
+              "type": "dex"
+            }
+          }
+        }
+      },
+      {
+        "id": "solana_SplitPool11111111111111111111111111111111",
+        "type": "pool",
+        "attributes": {
+          "address": "SplitPool11111111111111111111111111111111",
+          "name": "Splitfig / SOL",
+          "pool_created_at": "2026-12-05T03:16:46Z",
+          "base_token_price_usd": "0.01",
+          "reserve_in_usd": "22000",
+          "fdv_usd": "5000000000",
+          "volume_usd": {
+            "h24": "1500"
+          }
+        },
+        "relationships": {
+          "base_token": {
+            "data": {
+              "id": "solana_SplitMint11111111111111111111111111111111",
+              "type": "token"
+            }
+          },
+          "quote_token": {
+            "data": {
+              "id": "solana_So11111111111111111111111111111111111111112",
+              "type": "token"
+            }
+          },
+          "dex": {
+            "data": {
+              "id": "meteora",
+              "type": "dex"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "id": "solana_NorthMint11111111111111111111111111111111",
+        "type": "token",
+        "attributes": {
+          "address": "NorthMint11111111111111111111111111111111",
+          "name": "Northstar",
+          "symbol": "NORTH",
+          "decimals": 6
+        }
+      },
+      {
+        "id": "solana_MintkeyMint111111111111111111111111111111",
+        "type": "token",
+        "attributes": {
+          "address": "MintkeyMint111111111111111111111111111111",
+          "name": "Mintkey",
+          "symbol": "MINTY",
+          "decimals": 6
+        }
+      },
+      {
+        "id": "solana_SplitMint11111111111111111111111111111111",
+        "type": "token",
+        "attributes": {
+          "address": "SplitMint11111111111111111111111111111111",
+          "name": "Splitfig",
+          "symbol": "SPLIT",
+          "decimals": 6
+        }
+      },
+      {
+        "id": "solana_So11111111111111111111111111111111111111112",
+        "type": "token",
+        "attributes": {
+          "address": "So11111111111111111111111111111111111111112",
+          "name": "Wrapped SOL",
+          "symbol": "SOL",
+          "decimals": 9
+        }
+      }
+    ]
+  },
+  "cases": {
+    "NorthMint11111111111111111111111111111111": {
+      "token": {
+        "data": {
+          "id": "solana_NorthMint11111111111111111111111111111111",
+          "type": "token",
+          "attributes": {
+            "address": "NorthMint11111111111111111111111111111111",
+            "name": "Northstar",
+            "symbol": "NORTH",
+            "decimals": 6,
+            "total_supply": "1000000000000000",
+            "normalized_total_supply": "1000000000",
+            "price_usd": "0.0025",
+            "fdv_usd": "2500000"
+          }
+        }
+      },
+      "info": {
+        "data": {
+          "id": "solana_NorthMint11111111111111111111111111111111",
+          "type": "token",
+          "attributes": {
+            "address": "NorthMint11111111111111111111111111111111",
+            "name": "Northstar",
+            "symbol": "NORTH",
+            "decimals": 6,
+            "mint_authority": "no",
+            "freeze_authority": "no",
+            "gt_score": 71.5,
+            "holders": {
+              "count": 120,
+              "distribution_percentage": null,
+              "last_updated": "2026-12-05T03:19:39Z"
+            }
+          }
+        }
+      },
+      "pool": {
+        "data": {
+          "id": "solana_NorthPool11111111111111111111111111111111",
+          "type": "pool",
+          "attributes": {
+            "address": "NorthPool11111111111111111111111111111111",
+            "name": "Northstar / SOL",
+            "pool_created_at": "2026-12-05T03:16:46Z",
+            "base_token_price_usd": "0.0025",
+            "reserve_in_usd": "18420.55",
+            "fdv_usd": "2500000",
+            "volume_usd": {
+              "h24": "42000.5"
+            }
+          },
+          "relationships": {
+            "base_token": {
+              "data": {
+                "id": "solana_NorthMint11111111111111111111111111111111",
+                "type": "token"
+              }
+            },
+            "quote_token": {
+              "data": {
+                "id": "solana_So11111111111111111111111111111111111111112",
+                "type": "token"
+              }
+            },
+            "dex": {
+              "data": {
+                "id": "raydium",
+                "type": "dex"
+              }
+            }
+          }
+        },
+        "included": [
+          {
+            "id": "solana_NorthMint11111111111111111111111111111111",
+            "type": "token",
+            "attributes": {
+              "address": "NorthMint11111111111111111111111111111111",
+              "name": "Northstar",
+              "symbol": "NORTH",
+              "decimals": 6
+            }
+          },
+          {
+            "id": "solana_So11111111111111111111111111111111111111112",
+            "type": "token",
+            "attributes": {
+              "address": "So11111111111111111111111111111111111111112",
+              "name": "Wrapped SOL",
+              "symbol": "SOL",
+              "decimals": 9
+            }
+          }
+        ]
+      },
+      "top_holders": {
+        "unavailable": true,
+        "reason": "not requested: top holders are an Analyst-plan endpoint and this run uses the demo plan"
+      },
+      "dexscreener": {
+        "pairs": [
+          {
+            "chainId": "solana",
+            "dexId": "raydium",
+            "pairAddress": "NorthPool11111111111111111111111111111111",
+            "baseToken": {
+              "address": "NorthMint11111111111111111111111111111111",
+              "name": "Northstar",
+              "symbol": "NORTH"
+            },
+            "quoteToken": {
+              "address": "So11111111111111111111111111111111111111112",
+              "symbol": "SOL"
+            },
+            "priceUsd": "0.00248"
+          }
+        ]
+      },
+      "rpc_mint": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": {
+          "context": {
+            "slot": 321
+          },
+          "value": {
+            "data": [
+              "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIDGpH6NAwAGAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "base64"
+            ],
+            "executable": false,
+            "lamports": 1461600,
+            "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "space": 82
+          }
+        }
+      },
+      "rpc_holders": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": {
+          "context": {
+            "slot": 321
+          },
+          "value": [
+            {
+              "address": "NorthHolderA",
+              "amount": "84000000000000",
+              "decimals": 6,
+              "uiAmountString": "84000000"
+            },
+            {
+              "address": "NorthHolderB",
+              "amount": "40000000000000",
+              "decimals": 6,
+              "uiAmountString": "40000000"
+            },
+            {
+              "address": "NorthHolderC",
+              "amount": "35000000000000",
+              "decimals": 6,
+              "uiAmountString": "35000000"
+            },
+            {
+              "address": "NorthHolderD",
+              "amount": "32000000000000",
+              "decimals": 6,
+              "uiAmountString": "32000000"
+            },
+            {
+              "address": "NorthHolderE",
+              "amount": "28000000000000",
+              "decimals": 6,
+              "uiAmountString": "28000000"
+            },
+            {
+              "address": "NorthHolderF",
+              "amount": "24000000000000",
+              "decimals": 6,
+              "uiAmountString": "24000000"
+            },
+            {
+              "address": "NorthHolderG",
+              "amount": "21000000000000",
+              "decimals": 6,
+              "uiAmountString": "21000000"
+            },
+            {
+              "address": "NorthHolderH",
+              "amount": "18000000000000",
+              "decimals": 6,
+              "uiAmountString": "18000000"
+            },
+            {
+              "address": "NorthHolderI",
+              "amount": "16000000000000",
+              "decimals": 6,
+              "uiAmountString": "16000000"
+            },
+            {
+              "address": "NorthHolderJ",
+              "amount": "14000000000000",
+              "decimals": 6,
+              "uiAmountString": "14000000"
+            }
+          ]
+        }
+      },
+      "rugcheck": {
+        "mint": "NorthMint11111111111111111111111111111111",
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "rugged": false,
+        "score_normalised": 40,
+        "risks": [
+          {
+            "name": "Large Amount of LP Unlocked",
+            "level": "danger",
+            "description": "LP tokens are unlocked."
+          }
+        ],
+        "insiderNetworks": [],
+        "graphInsidersDetected": 0,
+        "topHolders": []
+      }
+    },
+    "MintkeyMint111111111111111111111111111111": {
+      "token": {
+        "data": {
+          "id": "solana_MintkeyMint111111111111111111111111111111",
+          "type": "token",
+          "attributes": {
+            "address": "MintkeyMint111111111111111111111111111111",
+            "name": "Mintkey",
+            "symbol": "MINTY",
+            "decimals": 6,
+            "total_supply": "1000000000000000",
+            "normalized_total_supply": "1000000000",
+            "price_usd": "0.0008",
+            "fdv_usd": "800000"
+          }
+        }
+      },
+      "info": {
+        "data": {
+          "id": "solana_MintkeyMint111111111111111111111111111111",
+          "type": "token",
+          "attributes": {
+            "address": "MintkeyMint111111111111111111111111111111",
+            "name": "Mintkey",
+            "symbol": "MINTY",
+            "decimals": 6,
+            "mint_authority": "yes",
+            "freeze_authority": "no",
+            "gt_score": 12.0,
+            "holders": {
+              "count": 18,
+              "distribution_percentage": null,
+              "last_updated": "2026-12-05T03:19:39Z"
+            }
+          }
+        }
+      },
+      "pool": {
+        "data": {
+          "id": "solana_MintkeyPool111111111111111111111111111111",
+          "type": "pool",
+          "attributes": {
+            "address": "MintkeyPool111111111111111111111111111111",
+            "name": "Mintkey / SOL",
+            "pool_created_at": "2026-12-05T03:16:46Z",
+            "base_token_price_usd": "0.0008",
+            "reserve_in_usd": "932.54",
+            "fdv_usd": "800000",
+            "volume_usd": {
+              "h24": "410.2"
+            }
+          },
+          "relationships": {
+            "base_token": {
+              "data": {
+                "id": "solana_MintkeyMint111111111111111111111111111111",
+                "type": "token"
+              }
+            },
+            "quote_token": {
+              "data": {
+                "id": "solana_So11111111111111111111111111111111111111112",
+                "type": "token"
+              }
+            },
+            "dex": {
+              "data": {
+                "id": "pump-fun",
+                "type": "dex"
+              }
+            }
+          }
+        },
+        "included": [
+          {
+            "id": "solana_MintkeyMint111111111111111111111111111111",
+            "type": "token",
+            "attributes": {
+              "address": "MintkeyMint111111111111111111111111111111",
+              "name": "Mintkey",
+              "symbol": "MINTY",
+              "decimals": 6
+            }
+          },
+          {
+            "id": "solana_So11111111111111111111111111111111111111112",
+            "type": "token",
+            "attributes": {
+              "address": "So11111111111111111111111111111111111111112",
+              "name": "Wrapped SOL",
+              "symbol": "SOL",
+              "decimals": 9
+            }
+          }
+        ]
+      },
+      "top_holders": {
+        "unavailable": true,
+        "reason": "not requested: top holders are an Analyst-plan endpoint and this run uses the demo plan"
+      },
+      "dexscreener": {
+        "unavailable": true,
+        "reason": "dexscreener_not_fetched"
+      },
+      "rpc_mint": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": {
+          "context": {
+            "slot": 321
+          },
+          "value": {
+            "data": [
+              "AQAAABERERERERERERERERERERERERERERERERERERERERERAIDGpH6NAwAGAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "base64"
+            ],
+            "executable": false,
+            "lamports": 1461600,
+            "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "space": 82
+          }
+        }
+      },
+      "rpc_holders": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": {
+          "context": {
+            "slot": 321
+          },
+          "value": [
+            {
+              "address": "MintkeyWhale",
+              "amount": "440000000000000",
+              "decimals": 6,
+              "uiAmountString": "440000000"
+            },
+            {
+              "address": "MintkeyHolder1",
+              "amount": "5000000000000",
+              "decimals": 6,
+              "uiAmountString": "5000000"
+            },
+            {
+              "address": "MintkeyHolder2",
+              "amount": "5000000000000",
+              "decimals": 6,
+              "uiAmountString": "5000000"
+            },
+            {
+              "address": "MintkeyHolder3",
+              "amount": "5000000000000",
+              "decimals": 6,
+              "uiAmountString": "5000000"
+            },
+            {
+              "address": "MintkeyHolder4",
+              "amount": "5000000000000",
+              "decimals": 6,
+              "uiAmountString": "5000000"
+            },
+            {
+              "address": "MintkeyHolder5",
+              "amount": "5000000000000",
+              "decimals": 6,
+              "uiAmountString": "5000000"
+            },
+            {
+              "address": "MintkeyHolder6",
+              "amount": "5000000000000",
+              "decimals": 6,
+              "uiAmountString": "5000000"
+            },
+            {
+              "address": "MintkeyHolder7",
+              "amount": "5000000000000",
+              "decimals": 6,
+              "uiAmountString": "5000000"
+            },
+            {
+              "address": "MintkeyHolder8",
+              "amount": "5000000000000",
+              "decimals": 6,
+              "uiAmountString": "5000000"
+            },
+            {
+              "address": "MintkeyHolder9",
+              "amount": "5000000000000",
+              "decimals": 6,
+              "uiAmountString": "5000000"
+            }
+          ]
+        }
+      },
+      "rugcheck": {
+        "unavailable": true,
+        "reason": "rugcheck_not_fetched"
+      }
+    },
+    "SplitMint11111111111111111111111111111111": {
+      "token": {
+        "data": {
+          "id": "solana_SplitMint11111111111111111111111111111111",
+          "type": "token",
+          "attributes": {
+            "address": "SplitMint11111111111111111111111111111111",
+            "name": "Splitfig",
+            "symbol": "SPLIT",
+            "decimals": 9,
+            "total_supply": "500000000000000000000",
+            "normalized_total_supply": "500000000000",
+            "price_usd": "0.01",
+            "fdv_usd": "5000000000"
+          }
+        }
+      },
+      "info": {
+        "data": {
+          "id": "solana_SplitMint11111111111111111111111111111111",
+          "type": "token",
+          "attributes": {
+            "address": "SplitMint11111111111111111111111111111111",
+            "name": "Splitfig",
+            "symbol": "SPLIT",
+            "decimals": 9,
+            "mint_authority": "no",
+            "freeze_authority": "no",
+            "gt_score": 33.0,
+            "holders": {
+              "count": 40,
+              "distribution_percentage": null,
+              "last_updated": "2026-12-05T03:19:39Z"
+            }
+          }
+        }
+      },
+      "pool": {
+        "data": {
+          "id": "solana_SplitPool11111111111111111111111111111111",
+          "type": "pool",
+          "attributes": {
+            "address": "SplitPool11111111111111111111111111111111",
+            "name": "Splitfig / SOL",
+            "pool_created_at": "2026-12-05T03:16:46Z",
+            "base_token_price_usd": "0.01",
+            "reserve_in_usd": "22000",
+            "fdv_usd": "5000000000",
+            "volume_usd": {
+              "h24": "1500"
+            }
+          },
+          "relationships": {
+            "base_token": {
+              "data": {
+                "id": "solana_SplitMint11111111111111111111111111111111",
+                "type": "token"
+              }
+            },
+            "quote_token": {
+              "data": {
+                "id": "solana_So11111111111111111111111111111111111111112",
+                "type": "token"
+              }
+            },
+            "dex": {
+              "data": {
+                "id": "meteora",
+                "type": "dex"
+              }
+            }
+          }
+        },
+        "included": [
+          {
+            "id": "solana_SplitMint11111111111111111111111111111111",
+            "type": "token",
+            "attributes": {
+              "address": "SplitMint11111111111111111111111111111111",
+              "name": "Splitfig",
+              "symbol": "SPLIT",
+              "decimals": 6
+            }
+          },
+          {
+            "id": "solana_So11111111111111111111111111111111111111112",
+            "type": "token",
+            "attributes": {
+              "address": "So11111111111111111111111111111111111111112",
+              "name": "Wrapped SOL",
+              "symbol": "SOL",
+              "decimals": 9
+            }
+          }
+        ]
+      },
+      "top_holders": {
+        "data": {
+          "id": "solana_SplitMint11111111111111111111111111111111",
+          "type": "top_holder",
+          "attributes": {
+            "holders": [
+              {
+                "rank": 1,
+                "address": "SplitTopHolder",
+                "percentage": "40.00",
+                "amount": "200000000000"
+              }
+            ]
+          }
+        }
+      },
+      "dexscreener": {
+        "pairs": [
+          {
+            "chainId": "solana",
+            "dexId": "raydium",
+            "pairAddress": "SplitPool11111111111111111111111111111111",
+            "baseToken": {
+              "address": "SplitMint11111111111111111111111111111111",
+              "name": "Splitfig",
+              "symbol": "SPLIT"
+            },
+            "quoteToken": {
+              "address": "So11111111111111111111111111111111111111112",
+              "symbol": "SOL"
+            },
+            "priceUsd": "0.004"
+          }
+        ]
+      },
+      "rpc_mint": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": {
+          "context": {
+            "slot": 321
+          },
+          "value": {
+            "data": [
+              "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBjUr/GAQAGAQEAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIg==",
+              "base64"
+            ],
+            "executable": false,
+            "lamports": 1461600,
+            "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "space": 82
+          }
+        }
+      },
+      "rpc_holders": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": {
+          "context": {
+            "slot": 321
+          },
+          "value": [
+            {
+              "address": "SplitHolderA",
+              "amount": "60000000000000",
+              "decimals": 6,
+              "uiAmountString": "60000000"
+            },
+            {
+              "address": "SplitHolder1",
+              "amount": "10000000000000",
+              "decimals": 6,
+              "uiAmountString": "10000000"
+            },
+            {
+              "address": "SplitHolder2",
+              "amount": "10000000000000",
+              "decimals": 6,
+              "uiAmountString": "10000000"
+            },
+            {
+              "address": "SplitHolder3",
+              "amount": "10000000000000",
+              "decimals": 6,
+              "uiAmountString": "10000000"
+            },
+            {
+              "address": "SplitHolder4",
+              "amount": "10000000000000",
+              "decimals": 6,
+              "uiAmountString": "10000000"
+            },
+            {
+              "address": "SplitHolder5",
+              "amount": "10000000000000",
+              "decimals": 6,
+              "uiAmountString": "10000000"
+            },
+            {
+              "address": "SplitHolder6",
+              "amount": "10000000000000",
+              "decimals": 6,
+              "uiAmountString": "10000000"
+            },
+            {
+              "address": "SplitHolder7",
+              "amount": "10000000000000",
+              "decimals": 6,
+              "uiAmountString": "10000000"
+            },
+            {
+              "address": "SplitHolder8",
+              "amount": "10000000000000",
+              "decimals": 6,
+              "uiAmountString": "10000000"
+            },
+            {
+              "address": "SplitHolder9",
+              "amount": "10000000000000",
+              "decimals": 6,
+              "uiAmountString": "10000000"
+            }
+          ]
+        }
+      },
+      "rugcheck": {
+        "mint": "SplitMint11111111111111111111111111111111",
+        "mintAuthority": null,
+        "freezeAuthority": "22222222222222222222222222222222",
+        "rugged": false,
+        "score_normalised": 20,
+        "risks": [],
+        "insiderNetworks": [],
+        "graphInsidersDetected": 0,
+        "topHolders": []
+      }
+    }
+  }
+}

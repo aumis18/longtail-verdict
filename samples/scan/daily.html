@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Long Tail Verdict</title>
+<style>
+:root {
+  --paper: #f3efe4;
+  --ink: #1d1a16;
+  --muted: #5e574c;
+  --line: #d9d0c1;
+  --card: #fffdf8;
+  --ready: #1f6b45;
+  --ready-bg: #e5f2ea;
+  --block: #8d2f2a;
+  --block-bg: #f8e8e4;
+  --differ: #8a5a12;
+  --differ-bg: #f8efd8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.5 Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+}
+main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+header.page { border-bottom: 1px solid var(--ink); padding-bottom: 16px; margin-bottom: 24px; }
+.kicker {
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+h1 { font-size: 40px; line-height: 1.05; font-weight: 600; margin: 0 0 8px; }
+h2 { font-size: 26px; margin: 0 0 8px; }
+h3 { font-size: 16px; margin: 18px 0 6px; letter-spacing: 0.04em; text-transform: uppercase; }
+.lede { font-size: 18px; margin: 0; }
+.meta, .note, footer, td, th { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: 13px; }
+.meta, .hash, .memo { overflow-wrap: anywhere; }
+.meta { color: var(--muted); }
+.counts { display: flex; gap: 12px; flex-wrap: wrap; margin: 18px 0; }
+.stamp {
+  display: inline-block;
+  padding: 4px 8px;
+  border: 1px solid currentColor;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+}
+.stamp.ready { color: var(--ready); background: var(--ready-bg); }
+.stamp.block { color: var(--block); background: var(--block-bg); }
+article.case {
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: 18px 18px 8px;
+  margin: 0 0 16px;
+}
+ul { margin: 6px 0 12px; padding-left: 18px; }
+.table-scroll { overflow-x: auto; max-width: 100%; margin: 8px 0 14px; }
+table { width: max-content; min-width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; white-space: nowrap; }
+tr.differ td { background: var(--differ-bg); color: var(--differ); }
+.memo { font-size: 17px; }
+.hash { word-break: break-all; color: var(--muted); }
+.caveat, .banner {
+  border-left: 3px solid var(--ink);
+  padding: 8px 12px;
+  margin: 16px 0;
+}
+footer { margin-top: 28px; color: var(--muted); }
+a { color: inherit; }
+@media (max-width: 640px) {
+  h1 { font-size: 32px; }
+  main { padding: 20px 14px 48px; }
+  article.case { padding: 14px 12px 4px; }
+}
+</style>
+</head>
+<body>
+<main>
+<header class="page">
+<p class="kicker">Long Tail Verdict · Solana · read only</p>
+<h1>Daily pool brief</h1>
+<p class="lede">A checklist over a frozen CoinGecko and on-chain dossier. The only verdicts are READY_FOR_REVIEW and BLOCK.</p>
+<p class="meta">Generated 2026-12-05T12:00:00Z · mode fixtures · CoinGecko fixture · 3 pools, limit 10</p>
+</header>
+<div class="counts">
+<span class="stamp ready">READY_FOR_REVIEW 1</span>
+<span class="stamp block">BLOCK 2</span>
+</div>
+<p class="banner">READY_FOR_REVIEW means the checklist passed. It is not a statement that a pool is safe, and it is not a trade instruction.</p>
+<p>Data by CoinGecko — <a href="https://www.coingecko.com/">https://www.coingecko.com/</a></p>
+<article class="case">
+<p class="stamp ready">READY_FOR_REVIEW</p>
+<h2>NORTH <span class="meta">Northstar</span></h2>
+<p class="meta">Pool NorthPool11111111111111111111111111111111<br>Mint NorthMint11111111111111111111111111111111<br>DEX raydium · created 2026-12-05T03:16:46Z</p>
+<p class="memo">Verdict: READY_FOR_REVIEW
+
+Sources: price/reserve: CoinGecko; mint: Solana RPC; holders: Solana RPC.
+
+NORTH (Northstar) is Solana pool NorthPool11111111111111111111111111111111.
+CoinGecko price is 0.00250 USD and CoinGecko reserve is 18420.55 USD.
+Mint authority is revoked. Freeze authority is revoked.
+Largest holder share is 8.40 percent.
+
+Report reasons: none
+Warning: rugcheck warning: Large Amount of LP Unlocked.
+
+What would change this verdict
+- A failed checklist line, or a required fact becoming unknown, would change this verdict.</p>
+<p class="meta">Memo template · grounding pass · holder source Solana RPC</p>
+<h3>Checklist</h3><ul>
+<li>on-chain mint authority is revoked</li>
+<li>on-chain freeze authority is revoked</li>
+<li>CoinGecko reserve 18420.55 USD meets the minimum 5000 USD</li>
+<li>CoinGecko price 0.00250 USD is on the dossier</li>
+<li>on-chain top holder share 8.40 percent is within the maximum 20 percent</li>
+<li>on-chain top ten holder share 31.20 percent is within the maximum 50 percent</li>
+</ul>
+<h3>Warnings</h3><ul>
+<li>rugcheck warning: Large Amount of LP Unlocked</li>
+</ul>
+<h3>CoinGecko compared with the chain</h3>
+<p class="note">No compared CoinGecko and on-chain values differ.</p>
+<div class="table-scroll"><table><thead><tr><th>Field</th><th>Status</th><th>CoinGecko</th><th>Source</th><th>Value</th></tr></thead><tbody>
+<tr><td>decimals</td><td>agree</td><td>6</td><td>Solana RPC</td><td>6</td></tr>
+<tr><td>supply</td><td>agree (relative tolerance 0.01)</td><td>1.00B</td><td>Solana RPC</td><td>1.00B</td></tr>
+<tr><td>mint authority</td><td>agree</td><td>revoked</td><td>Solana RPC</td><td>revoked</td></tr>
+<tr><td>freeze authority</td><td>agree</td><td>revoked</td><td>Solana RPC</td><td>revoked</td></tr>
+<tr><td>top holder share</td><td>incomplete</td><td>unknown</td><td>Solana RPC</td><td>8.40</td></tr>
+</tbody></table></div>
+<h3>Listing cross-check</h3>
+<p class="meta">CoinGecko price 0.00250, DexScreener price 0.00248, relative gap 0.008, status within_band.</p>
+<h3>Evidence</h3><ul>
+<li><code>ev-cg-discovery</code> coingecko new_pool: ok</li>
+<li><code>ev-cg-pool</code> coingecko pool: ok</li>
+<li><code>ev-cg-token</code> coingecko token: ok</li>
+<li><code>ev-cg-info</code> coingecko token_info: ok</li>
+<li><code>ev-cg-holders</code> coingecko top_holders: not ok (not requested: top holders are an Analyst-plan endpoint and this run uses the demo plan)</li>
+<li><code>ev-rpc-mint</code> solana_rpc mint_account: ok</li>
+<li><code>ev-rpc-holders</code> solana_rpc largest_accounts: ok</li>
+<li><code>ev-dex-pair</code> dexscreener pair: ok</li>
+<li><code>ev-rugcheck</code> rugcheck report: ok</li>
+</ul>
+<p class="hash">sha256 1679d580fd267e134ccf933df78f185634d48b14c521426a8f9c46375f70c53e</p>
+</article>
+<article class="case">
+<p class="stamp block">BLOCK</p>
+<h2>MINTY <span class="meta">Mintkey</span></h2>
+<p class="meta">Pool MintkeyPool111111111111111111111111111111<br>Mint MintkeyMint111111111111111111111111111111<br>DEX pump-fun · created 2026-12-05T03:16:46Z</p>
+<p class="memo">Verdict: BLOCK
+
+Sources: price/reserve: CoinGecko; mint: Solana RPC; holders: Solana RPC.
+
+MINTY (Mintkey) is Solana pool MintkeyPool111111111111111111111111111111.
+CoinGecko price is 0.000800 USD and CoinGecko reserve is 932.54 USD.
+Mint authority is active. Freeze authority is revoked.
+Largest holder share is 44.00 percent.
+
+Report reasons: mint-authority, reserve, top-holder
+
+What would change this verdict
+- mint authority revoked
+- reserve reaches $5,000
+- top holder share below 20%</p>
+<p class="meta">Memo template · grounding pass · holder source Solana RPC</p>
+<h3>Reasons</h3><ul>
+<li>`mint-authority` on-chain mint authority is active</li>
+<li>`reserve` CoinGecko reserve 932.54 USD is below the minimum 5000 USD</li>
+<li>`top-holder` on-chain top holder share 44.00 percent is above the maximum 20 percent</li>
+</ul>
+<h3>Warnings</h3><ul>
+<li>rugcheck is unknown (rugcheck_not_fetched)</li>
+</ul>
+<h3>CoinGecko compared with the chain</h3>
+<p class="note">No compared CoinGecko and on-chain values differ.</p>
+<div class="table-scroll"><table><thead><tr><th>Field</th><th>Status</th><th>CoinGecko</th><th>Source</th><th>Value</th></tr></thead><tbody>
+<tr><td>decimals</td><td>agree</td><td>6</td><td>Solana RPC</td><td>6</td></tr>
+<tr><td>supply</td><td>agree (relative tolerance 0.01)</td><td>1.00B</td><td>Solana RPC</td><td>1.00B</td></tr>
+<tr><td>mint authority</td><td>agree</td><td>active</td><td>Solana RPC</td><td>active</td></tr>
+<tr><td>freeze authority</td><td>agree</td><td>revoked</td><td>Solana RPC</td><td>revoked</td></tr>
+<tr><td>top holder share</td><td>incomplete</td><td>unknown</td><td>Solana RPC</td><td>44.00</td></tr>
+</tbody></table></div>
+<h3>Listing cross-check</h3>
+<p class="meta">CoinGecko price 0.000800, DexScreener price unknown, relative gap unknown, status incomplete.</p>
+<h3>Evidence</h3><ul>
+<li><code>ev-cg-discovery</code> coingecko new_pool: ok</li>
+<li><code>ev-cg-pool</code> coingecko pool: ok</li>
+<li><code>ev-cg-token</code> coingecko token: ok</li>
+<li><code>ev-cg-info</code> coingecko token_info: ok</li>
+<li><code>ev-cg-holders</code> coingecko top_holders: not ok (not requested: top holders are an Analyst-plan endpoint and this run uses the demo plan)</li>
+<li><code>ev-rpc-mint</code> solana_rpc mint_account: ok</li>
+<li><code>ev-rpc-holders</code> solana_rpc largest_accounts: ok</li>
+<li><code>ev-dex-pair</code> dexscreener pair: not ok (dexscreener_not_fetched)</li>
+<li><code>ev-rugcheck</code> rugcheck report: not ok (rugcheck_not_fetched)</li>
+</ul>
+<p class="hash">sha256 07bec1c2f08d61cb61acc4a84a31950030c5a57f82744f696ffbefa245c5a2b6</p>
+</article>
+<article class="case">
+<p class="stamp block">BLOCK</p>
+<h2>SPLIT <span class="meta">Splitfig</span></h2>
+<p class="meta">Pool SplitPool11111111111111111111111111111111<br>Mint SplitMint11111111111111111111111111111111<br>DEX meteora · created 2026-12-05T03:16:46Z</p>
+<p class="memo">Verdict: BLOCK
+
+Sources: price/reserve: CoinGecko; mint: Solana RPC; holders: Solana RPC.
+
+SPLIT (Splitfig) is Solana pool SplitPool11111111111111111111111111111111.
+CoinGecko price is 0.0100 USD and CoinGecko reserve is 22000.00 USD.
+Mint authority is revoked. Freeze authority is active.
+Largest holder share is 12.00 percent.
+
+Report reasons: freeze-authority, decimals, supply, disagreement, disagreement-2, price
+
+What would change this verdict
+- freeze authority revoked
+- CoinGecko decimals and the on-chain decimals agree
+- CoinGecko supply and the on-chain supply agree
+- CoinGecko freeze authority and the on-chain freeze authority agree
+- CoinGecko top holder share and the on-chain top holder share agree
+- CoinGecko and DexScreener prices inside the listing band</p>
+<p class="meta">Memo template · grounding pass · holder source Solana RPC</p>
+<h3>Reasons</h3><ul>
+<li>`freeze-authority` on-chain freeze authority is active</li>
+<li>`decimals` CoinGecko decimals 9 differs from on-chain decimals 6</li>
+<li>`supply` CoinGecko supply 500.00B differs from on-chain supply 0.500B</li>
+<li>`disagreement` CoinGecko freeze authority revoked differs from on-chain freeze authority active</li>
+<li>`disagreement-2` CoinGecko top holder share 40.00 differs from on-chain top holder share 12.00</li>
+<li>`price` CoinGecko price 0.0100 and DexScreener price 0.00400 differ by relative gap 0.600 which is above 0.250</li>
+</ul>
+<h3>CoinGecko compared with the chain</h3>
+<p class="note">Disagreement: at least one compared field does not match.</p>
+<div class="table-scroll"><table><thead><tr><th>Field</th><th>Status</th><th>CoinGecko</th><th>Source</th><th>Value</th></tr></thead><tbody>
+<tr class="differ"><td>decimals</td><td>differ</td><td>9</td><td>Solana RPC</td><td>6</td></tr>
+<tr class="differ"><td>supply</td><td>differ (relative tolerance 0.01)</td><td>500.00B</td><td>Solana RPC</td><td>0.50B</td></tr>
+<tr><td>mint authority</td><td>agree</td><td>revoked</td><td>Solana RPC</td><td>revoked</td></tr>
+<tr class="differ"><td>freeze authority</td><td>differ</td><td>revoked</td><td>Solana RPC</td><td>active</td></tr>
+<tr class="differ"><td>top holder share</td><td>differ</td><td>40.00</td><td>Solana RPC</td><td>12.00</td></tr>
+</tbody></table></div>
+<h3>Listing cross-check</h3>
+<p class="meta">CoinGecko price 0.0100, DexScreener price 0.00400, relative gap 0.6, status differ.</p>
+<h3>Evidence</h3><ul>
+<li><code>ev-cg-discovery</code> coingecko new_pool: ok</li>
+<li><code>ev-cg-pool</code> coingecko pool: ok</li>
+<li><code>ev-cg-token</code> coingecko token: ok</li>
+<li><code>ev-cg-info</code> coingecko token_info: ok</li>
+<li><code>ev-cg-holders</code> coingecko top_holders: ok</li>
+<li><code>ev-rpc-mint</code> solana_rpc mint_account: ok</li>
+<li><code>ev-rpc-holders</code> solana_rpc largest_accounts: ok</li>
+<li><code>ev-dex-pair</code> dexscreener pair: ok</li>
+<li><code>ev-rugcheck</code> rugcheck report: ok</li>
+</ul>
+<p class="hash">sha256 8ee0120798456b37755455b5a17ac9a459c6dafc64474a6361aba4d723485c2c</p>
+</article>
+<h2>Disagreement and missing data</h2>
+<p>A disagreement is two present values that do not match. A missing value stays unknown. It is not filled in, and it does not count as a match.</p>
+<p>Holder share includes pool vaults when this desk cannot name them. Token-2022 extensions are not interpreted, so those mints are blocked.</p>
+<footer>Data by CoinGecko — <a href="https://www.coingecko.com/">https://www.coingecko.com/</a></footer>
+</main>
+</body>
+</html>

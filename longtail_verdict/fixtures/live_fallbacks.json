@@ -1,0 +1,12 @@
+{
+  "rugcheck_fallback_summary": "Holders came from rugcheck_fallback. The price is 0.197 and the reserve is 1.37M.",
+  "coingecko_top_holders_summary": "The holder source is coingecko_top_holders. The price is 0.197 and the reserve is 1.37M.",
+  "retry_leak": "The price is 0.197 and the reserve is 1.37M today. Holder share is elevated for this pool.\nPrevious summary rejected: internal field name.",
+  "bare_numbers": "0.00000173.\n50.29.",
+  "bidi_name": "\u202esisirC drazzilB",
+  "repeated_mint": {
+    "symbol": "5",
+    "mint": "xSGKzzzzzzzz",
+    "pools": ["C8Grzzzzzzzz", "D9Hsaaaaaaaa"]
+  }
+}

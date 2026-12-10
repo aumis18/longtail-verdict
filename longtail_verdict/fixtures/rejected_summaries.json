@@ -1,0 +1,7 @@
+{
+  "jup_supply": "Supply (CoinGecko / on-chain): 6.86B / 6.86B",
+  "usdc_agree": "CoinGecko supply and the on-chain supply agree",
+  "usdc_conditional": "The supply would agree once CoinGecko and the chain match.",
+  "reasons_label": "Reasons:\nReasons: Supply (CoinGecko / on-chain): 6.86B / 6.86B - CoinGecko supply and the on-chain supply agree",
+  "invented": "The reserve is 12345.67 USD."
+}

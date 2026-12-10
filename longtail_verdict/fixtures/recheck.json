@@ -1,0 +1,18 @@
+{
+  "PoolDropCollapse": {
+    "price_usd": "0.10",
+    "reserve_usd": "1000"
+  },
+  "PoolBlockHeld": {
+    "price_usd": "0.90",
+    "reserve_usd": "9000"
+  },
+  "PoolReadyHeld": {
+    "price_usd": "0.95",
+    "reserve_usd": "11000"
+  },
+  "PoolReadyFade": {
+    "price_usd": "0.05",
+    "reserve_usd": "500"
+  }
+}

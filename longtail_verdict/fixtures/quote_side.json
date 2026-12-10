@@ -1,0 +1,39 @@
+{
+  "note": "Requested mint is the quote asset. The dossier must stay on that mint.",
+  "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "token": {
+    "data": {
+      "attributes": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "price_usd": "1.00"
+      }
+    }
+  },
+  "pools": [
+    {
+      "data": {
+        "id": "solana_PoolMonero",
+        "type": "pool",
+        "attributes": {
+          "address": "PoolMonero",
+          "name": "MONERO / USDC",
+          "reserve_in_usd": "5000",
+          "base_token_price_usd": "0.50",
+          "quote_token_price_usd": "1.00",
+          "volume_usd": {"h24": "10"},
+          "fdv_usd": "999"
+        },
+        "relationships": {
+          "base_token": {"data": {"id": "solana_MonoMint111111111111111111111111111111111", "type": "token"}},
+          "quote_token": {"data": {"id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v", "type": "token"}}
+        }
+      },
+      "included": [
+        {"id": "solana_MonoMint111111111111111111111111111111111", "type": "token", "attributes": {"address": "MonoMint111111111111111111111111111111111", "symbol": "MONERO", "name": "MONERO"}},
+        {"id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v", "type": "token", "attributes": {"address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v", "symbol": "USDC", "name": "USD Coin"}}
+      ]
+    }
+  ]
+}

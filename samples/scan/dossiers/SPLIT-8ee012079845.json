@@ -1,0 +1,445 @@
+{
+  "content_sha256": "8ee0120798456b37755455b5a17ac9a459c6dafc64474a6361aba4d723485c2c",
+  "disagreements": [
+    {
+      "coingecko": "9",
+      "field": "decimals",
+      "onchain": "6",
+      "right_source": "solana_rpc",
+      "status": "differ"
+    },
+    {
+      "coingecko": "500000000000",
+      "comparison": "relative",
+      "field": "supply_ui",
+      "onchain": "500000000",
+      "right_source": "solana_rpc",
+      "status": "differ",
+      "tolerance": "0.01"
+    },
+    {
+      "coingecko": "revoked",
+      "field": "mint_authority",
+      "onchain": "revoked",
+      "right_source": "solana_rpc",
+      "status": "agree"
+    },
+    {
+      "coingecko": "revoked",
+      "field": "freeze_authority",
+      "onchain": "active",
+      "right_source": "solana_rpc",
+      "status": "differ"
+    },
+    {
+      "coingecko": "40.00",
+      "field": "top_holder_pct",
+      "onchain": "12.00",
+      "right_source": "solana_rpc",
+      "status": "differ"
+    }
+  ],
+  "evidence": [
+    {
+      "error": null,
+      "id": "ev-cg-discovery",
+      "kind": "new_pool",
+      "ok": true,
+      "payload": {
+        "dex": "meteora",
+        "fdv_usd": "5000000000",
+        "mint": "SplitMint11111111111111111111111111111111",
+        "name": "Splitfig",
+        "pool_address": "SplitPool11111111111111111111111111111111",
+        "pool_created_at": "2026-12-05T03:16:46Z",
+        "price_usd": "0.01",
+        "quote_mint": "So11111111111111111111111111111111111111112",
+        "quote_symbol": "SOL",
+        "reserve_usd": "22000",
+        "source": "geckoterminal",
+        "symbol": "SPLIT",
+        "volume_usd_h24": "1500"
+      },
+      "retrieved_at": "2026-12-05T12:00:00Z",
+      "source": "coingecko"
+    },
+    {
+      "error": null,
+      "id": "ev-cg-pool",
+      "kind": "pool",
+      "ok": true,
+      "payload": {
+        "data": {
+          "attributes": {
+            "address": "SplitPool11111111111111111111111111111111",
+            "base_token_price_usd": "0.01",
+            "fdv_usd": "5000000000",
+            "name": "Splitfig / SOL",
+            "pool_created_at": "2026-12-05T03:16:46Z",
+            "reserve_in_usd": "22000",
+            "volume_usd": {
+              "h24": "1500"
+            }
+          },
+          "id": "solana_SplitPool11111111111111111111111111111111",
+          "relationships": {
+            "base_token": {
+              "data": {
+                "id": "solana_SplitMint11111111111111111111111111111111",
+                "type": "token"
+              }
+            },
+            "dex": {
+              "data": {
+                "id": "meteora",
+                "type": "dex"
+              }
+            },
+            "quote_token": {
+              "data": {
+                "id": "solana_So11111111111111111111111111111111111111112",
+                "type": "token"
+              }
+            }
+          },
+          "type": "pool"
+        },
+        "included": [
+          {
+            "attributes": {
+              "address": "SplitMint11111111111111111111111111111111",
+              "decimals": 6,
+              "name": "Splitfig",
+              "symbol": "SPLIT"
+            },
+            "id": "solana_SplitMint11111111111111111111111111111111",
+            "type": "token"
+          },
+          {
+            "attributes": {
+              "address": "So11111111111111111111111111111111111111112",
+              "decimals": 9,
+              "name": "Wrapped SOL",
+              "symbol": "SOL"
+            },
+            "id": "solana_So11111111111111111111111111111111111111112",
+            "type": "token"
+          }
+        ]
+      },
+      "retrieved_at": "2026-12-05T12:00:00Z",
+      "source": "coingecko"
+    },
+    {
+      "error": null,
+      "id": "ev-cg-token",
+      "kind": "token",
+      "ok": true,
+      "payload": {
+        "data": {
+          "attributes": {
+            "address": "SplitMint11111111111111111111111111111111",
+            "decimals": 9,
+            "fdv_usd": "5000000000",
+            "name": "Splitfig",
+            "normalized_total_supply": "500000000000",
+            "price_usd": "0.01",
+            "symbol": "SPLIT",
+            "total_supply": "500000000000000000000"
+          },
+          "id": "solana_SplitMint11111111111111111111111111111111",
+          "type": "token"
+        }
+      },
+      "retrieved_at": "2026-12-05T12:00:00Z",
+      "source": "coingecko"
+    },
+    {
+      "error": null,
+      "id": "ev-cg-info",
+      "kind": "token_info",
+      "ok": true,
+      "payload": {
+        "data": {
+          "attributes": {
+            "address": "SplitMint11111111111111111111111111111111",
+            "decimals": 9,
+            "freeze_authority": "no",
+            "gt_score": "33.0",
+            "holders": {
+              "count": 40,
+              "distribution_percentage": null,
+              "last_updated": "2026-12-05T03:19:39Z"
+            },
+            "mint_authority": "no",
+            "name": "Splitfig",
+            "symbol": "SPLIT"
+          },
+          "id": "solana_SplitMint11111111111111111111111111111111",
+          "type": "token"
+        }
+      },
+      "retrieved_at": "2026-12-05T12:00:00Z",
+      "source": "coingecko"
+    },
+    {
+      "error": null,
+      "id": "ev-cg-holders",
+      "kind": "top_holders",
+      "ok": true,
+      "payload": {
+        "data": {
+          "attributes": {
+            "holders": [
+              {
+                "address": "SplitTopHolder",
+                "amount": "200000000000",
+                "percentage": "40.00",
+                "rank": 1
+              }
+            ]
+          },
+          "id": "solana_SplitMint11111111111111111111111111111111",
+          "type": "top_holder"
+        }
+      },
+      "retrieved_at": "2026-12-05T12:00:00Z",
+      "source": "coingecko"
+    },
+    {
+      "error": null,
+      "id": "ev-rpc-mint",
+      "kind": "mint_account",
+      "ok": true,
+      "payload": {
+        "account_found": true,
+        "decimals": 6,
+        "error": null,
+        "freeze_authority": "active",
+        "freeze_authority_pubkey": "2222222222222222222222222222222222222222222222222222222222222222",
+        "initialized": true,
+        "mint_authority": "revoked",
+        "mint_authority_pubkey": null,
+        "ok": true,
+        "program": "spl-token",
+        "supply_raw": "500000000000000",
+        "supply_ui": "500000000"
+      },
+      "retrieved_at": "2026-12-05T12:00:00Z",
+      "source": "solana_rpc"
+    },
+    {
+      "error": null,
+      "id": "ev-rpc-holders",
+      "kind": "largest_accounts",
+      "ok": true,
+      "payload": {
+        "accounts": [
+          {
+            "address": "SplitHolderA",
+            "amount_raw": "60000000000000",
+            "amount_ui": "60000000",
+            "pct": "12.00"
+          },
+          {
+            "address": "SplitHolder1",
+            "amount_raw": "10000000000000",
+            "amount_ui": "10000000",
+            "pct": "2.00"
+          },
+          {
+            "address": "SplitHolder2",
+            "amount_raw": "10000000000000",
+            "amount_ui": "10000000",
+            "pct": "2.00"
+          },
+          {
+            "address": "SplitHolder3",
+            "amount_raw": "10000000000000",
+            "amount_ui": "10000000",
+            "pct": "2.00"
+          },
+          {
+            "address": "SplitHolder4",
+            "amount_raw": "10000000000000",
+            "amount_ui": "10000000",
+            "pct": "2.00"
+          },
+          {
+            "address": "SplitHolder5",
+            "amount_raw": "10000000000000",
+            "amount_ui": "10000000",
+            "pct": "2.00"
+          },
+          {
+            "address": "SplitHolder6",
+            "amount_raw": "10000000000000",
+            "amount_ui": "10000000",
+            "pct": "2.00"
+          },
+          {
+            "address": "SplitHolder7",
+            "amount_raw": "10000000000000",
+            "amount_ui": "10000000",
+            "pct": "2.00"
+          },
+          {
+            "address": "SplitHolder8",
+            "amount_raw": "10000000000000",
+            "amount_ui": "10000000",
+            "pct": "2.00"
+          },
+          {
+            "address": "SplitHolder9",
+            "amount_raw": "10000000000000",
+            "amount_ui": "10000000",
+            "pct": "2.00"
+          }
+        ],
+        "error": null,
+        "holder_count_returned": 10,
+        "ok": true,
+        "top10_holder_pct": "30.00",
+        "top_holder_pct": "12.00"
+      },
+      "retrieved_at": "2026-12-05T12:00:00Z",
+      "source": "solana_rpc"
+    },
+    {
+      "error": null,
+      "id": "ev-dex-pair",
+      "kind": "pair",
+      "ok": true,
+      "payload": {
+        "dex": "raydium",
+        "fdv_usd": null,
+        "mint": "SplitMint11111111111111111111111111111111",
+        "name": "Splitfig",
+        "pool_address": "SplitPool11111111111111111111111111111111",
+        "pool_created_at": null,
+        "price_usd": "0.004",
+        "quote_mint": "So11111111111111111111111111111111111111112",
+        "quote_symbol": "SOL",
+        "reserve_usd": null,
+        "source": "dexscreener",
+        "symbol": "SPLIT",
+        "volume_usd_h24": null
+      },
+      "retrieved_at": "2026-12-05T12:00:00Z",
+      "source": "dexscreener"
+    },
+    {
+      "error": null,
+      "id": "ev-rugcheck",
+      "kind": "report",
+      "ok": true,
+      "payload": {
+        "cluster_status": "none_detected",
+        "danger_risks": [],
+        "error": null,
+        "freeze_authority": "active",
+        "holder_source": "solana_rpc",
+        "insider_holders": 0,
+        "insider_networks": 0,
+        "mint_authority": "revoked",
+        "ok": true,
+        "rugged": false,
+        "score_normalised": "20",
+        "warning_risks": []
+      },
+      "retrieved_at": "2026-12-05T12:00:00Z",
+      "source": "rugcheck"
+    }
+  ],
+  "facts": {
+    "attribution": "Data by CoinGecko \u2014 https://www.coingecko.com/",
+    "coingecko": {
+      "decimals": 9,
+      "fdv_usd": "5000000000",
+      "freeze_authority": "revoked",
+      "gt_score": "33.0",
+      "holders_count": 40,
+      "mint_authority": "revoked",
+      "price_source": "pool",
+      "price_usd": "0.01",
+      "reserve_usd": "22000",
+      "supply_ui": "500000000000",
+      "top_holder_pct": "40.00",
+      "volume_usd_h24": "1500"
+    },
+    "data_mode": "fixtures",
+    "dex": "meteora",
+    "display": {
+      "fdv_usd": "5.00B",
+      "price_usd": "0.0100",
+      "reserve_usd": "22000.00",
+      "supply_coingecko": "500.00B",
+      "supply_onchain": "0.50B",
+      "top10_holder_pct": "30.00",
+      "top_holder_pct": "12.00",
+      "volume_usd_h24": "1500.00"
+    },
+    "gates": {
+      "holder_pct_tolerance": "2",
+      "listing_price_rel_block": "0.25",
+      "max_top10_holder_pct": "50",
+      "max_top_holder_pct": "20",
+      "min_reserve_usd": "5000",
+      "supply_rel_tolerance": "0.01"
+    },
+    "listing_cross_check": {
+      "block_line": "0.25",
+      "coingecko_price_usd": "0.01",
+      "dexscreener_price_usd": "0.004",
+      "relative_gap": "0.6",
+      "status": "differ"
+    },
+    "mint": "SplitMint11111111111111111111111111111111",
+    "name": "Splitfig",
+    "network": "solana",
+    "onchain": {
+      "account_found": true,
+      "decimals": 6,
+      "error": null,
+      "freeze_authority": "active",
+      "freeze_authority_pubkey": "2222222222222222222222222222222222222222222222222222222222222222",
+      "holder_count_returned": 10,
+      "holder_error": null,
+      "holder_source": "solana_rpc",
+      "initialized": true,
+      "mint_authority": "revoked",
+      "mint_authority_pubkey": null,
+      "program": "spl-token",
+      "supply_raw": "500000000000000",
+      "supply_ui": "500000000",
+      "top10_holder_pct": "30.00",
+      "top_holder_pct": "12.00"
+    },
+    "pool_address": "SplitPool11111111111111111111111111111111",
+    "pool_created_at": "2026-12-05T03:16:46Z",
+    "quote_symbol": "SOL",
+    "rugcheck": {
+      "cluster_status": "none_detected",
+      "danger_risks": [],
+      "error": null,
+      "freeze_authority": "active",
+      "insider_holders": 0,
+      "insider_networks": 0,
+      "mint_authority": "revoked",
+      "ok": true,
+      "rugged": false,
+      "score_normalised": "20",
+      "warning_risks": []
+    },
+    "symbol": "SPLIT"
+  },
+  "frozen_at": "2026-12-05T12:00:00Z",
+  "schema": "longtail-verdict.dossier.v1",
+  "subject": {
+    "mint": "SplitMint11111111111111111111111111111111",
+    "name": "Splitfig",
+    "network": "solana",
+    "pool_address": "SplitPool11111111111111111111111111111111",
+    "symbol": "SPLIT"
+  }
+}

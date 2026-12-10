@@ -1,0 +1,255 @@
+{
+  "summary": {
+    "generated_at": "2026-12-05T12:00:00Z",
+    "rows": 6,
+    "not_due": 1,
+    "readings": 5,
+    "hits": 2,
+    "misses": 2,
+    "unscored": 1,
+    "scored": 4,
+    "horizons": {
+      "h24": {
+        "hit": 2,
+        "miss": 2,
+        "unscored": 1,
+        "empty": 0
+      },
+      "h72": {
+        "hit": 2,
+        "miss": 1,
+        "unscored": 1,
+        "empty": 0
+      }
+    },
+    "caveat": "This scoreboard is a small sample. It is not a trading record and it is not evidence of an edge. READY_FOR_REVIEW is not a recommendation to trade.",
+    "definitions": {
+      "hit": "BLOCK later collapsed, or READY_FOR_REVIEW later held",
+      "miss": "BLOCK later held, or READY_FOR_REVIEW later collapsed",
+      "collapse": "price or reserve fell to 20 percent or less of the logged value",
+      "held": "both price and reserve stayed at 50 percent or more of the logged value",
+      "unscored": "mixed move, or a later reading was missing"
+    },
+    "mode": "fixtures"
+  },
+  "rows": [
+    {
+      "verdict_id": "v-drop",
+      "at": "2026-12-02T00:00:00Z",
+      "pool_address": "PoolDropCollapse",
+      "mint": "MintDROP",
+      "symbol": "DROP",
+      "name": "DROP",
+      "verdict": "BLOCK",
+      "reasons": [
+        "recorded fixture"
+      ],
+      "warnings": [],
+      "price_usd": "1.00",
+      "reserve_usd": "10000",
+      "dossier_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "memo_source": "template",
+      "grounding_ok": true,
+      "rechecks": {
+        "h24": {
+          "observed_at": "2026-12-05T12:00:00Z",
+          "observed_age_hours": "84.00",
+          "price_usd": "0.10",
+          "reserve_usd": "1000",
+          "error": null,
+          "outcome": "collapse",
+          "score": "hit",
+          "reading_id": "d8b957521c3fb43c",
+          "horizon": "h24"
+        },
+        "h72": {
+          "observed_at": "2026-12-05T12:00:00Z",
+          "observed_age_hours": "84.00",
+          "price_usd": "0.10",
+          "reserve_usd": "1000",
+          "error": null,
+          "outcome": "collapse",
+          "score": "hit",
+          "reading_id": "d8b957521c3fb43c",
+          "horizon": "h72"
+        }
+      }
+    },
+    {
+      "verdict_id": "v-stay",
+      "at": "2026-12-02T00:00:00Z",
+      "pool_address": "PoolBlockHeld",
+      "mint": "MintSTAY",
+      "symbol": "STAY",
+      "name": "STAY",
+      "verdict": "BLOCK",
+      "reasons": [
+        "recorded fixture"
+      ],
+      "warnings": [],
+      "price_usd": "1.00",
+      "reserve_usd": "10000",
+      "dossier_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "memo_source": "template",
+      "grounding_ok": true,
+      "rechecks": {
+        "h24": {
+          "observed_at": "2026-12-05T12:00:00Z",
+          "observed_age_hours": "84.00",
+          "price_usd": "0.90",
+          "reserve_usd": "9000",
+          "error": null,
+          "outcome": "held",
+          "score": "miss",
+          "reading_id": "b151d24ca80ef02b",
+          "horizon": "h24"
+        },
+        "h72": {
+          "observed_at": "2026-12-05T12:00:00Z",
+          "observed_age_hours": "84.00",
+          "price_usd": "0.90",
+          "reserve_usd": "9000",
+          "error": null,
+          "outcome": "held",
+          "score": "miss",
+          "reading_id": "b151d24ca80ef02b",
+          "horizon": "h72"
+        }
+      }
+    },
+    {
+      "verdict_id": "v-steady",
+      "at": "2026-12-02T00:00:00Z",
+      "pool_address": "PoolReadyHeld",
+      "mint": "MintSTEADY",
+      "symbol": "STEADY",
+      "name": "STEADY",
+      "verdict": "READY_FOR_REVIEW",
+      "reasons": [
+        "recorded fixture"
+      ],
+      "warnings": [],
+      "price_usd": "1.00",
+      "reserve_usd": "10000",
+      "dossier_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "memo_source": "template",
+      "grounding_ok": true,
+      "rechecks": {
+        "h24": {
+          "observed_at": "2026-12-05T12:00:00Z",
+          "observed_age_hours": "84.00",
+          "price_usd": "0.95",
+          "reserve_usd": "11000",
+          "error": null,
+          "outcome": "held",
+          "score": "hit",
+          "reading_id": "388e053e82168850",
+          "horizon": "h24"
+        },
+        "h72": {
+          "observed_at": "2026-12-05T12:00:00Z",
+          "observed_age_hours": "84.00",
+          "price_usd": "0.95",
+          "reserve_usd": "11000",
+          "error": null,
+          "outcome": "held",
+          "score": "hit",
+          "reading_id": "388e053e82168850",
+          "horizon": "h72"
+        }
+      }
+    },
+    {
+      "verdict_id": "v-fade",
+      "at": "2026-12-04T00:00:00Z",
+      "pool_address": "PoolReadyFade",
+      "mint": "MintFADE",
+      "symbol": "FADE",
+      "name": "FADE",
+      "verdict": "READY_FOR_REVIEW",
+      "reasons": [
+        "recorded fixture"
+      ],
+      "warnings": [],
+      "price_usd": "1.00",
+      "reserve_usd": "8000",
+      "dossier_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "memo_source": "template",
+      "grounding_ok": true,
+      "rechecks": {
+        "h24": {
+          "observed_at": "2026-12-05T12:00:00Z",
+          "observed_age_hours": "36.00",
+          "price_usd": "0.05",
+          "reserve_usd": "500",
+          "error": null,
+          "outcome": "collapse",
+          "score": "miss",
+          "reading_id": "aca5f7e190ec5fe2",
+          "horizon": "h24"
+        }
+      }
+    },
+    {
+      "verdict_id": "v-fresh",
+      "at": "2026-12-05T10:00:00Z",
+      "pool_address": "PoolTooNew",
+      "mint": "MintFRESH",
+      "symbol": "FRESH",
+      "name": "FRESH",
+      "verdict": "READY_FOR_REVIEW",
+      "reasons": [
+        "recorded fixture"
+      ],
+      "warnings": [],
+      "price_usd": "1.00",
+      "reserve_usd": "9000",
+      "dossier_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "memo_source": "template",
+      "grounding_ok": true,
+      "rechecks": {}
+    },
+    {
+      "verdict_id": "v-gone",
+      "at": "2026-12-02T00:00:00Z",
+      "pool_address": "PoolUnknown",
+      "mint": "MintGONE",
+      "symbol": "GONE",
+      "name": "GONE",
+      "verdict": "BLOCK",
+      "reasons": [
+        "recorded fixture"
+      ],
+      "warnings": [],
+      "price_usd": "1.00",
+      "reserve_usd": "7000",
+      "dossier_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "memo_source": "template",
+      "grounding_ok": true,
+      "rechecks": {
+        "h24": {
+          "observed_at": "2026-12-05T12:00:00Z",
+          "observed_age_hours": "84.00",
+          "price_usd": null,
+          "reserve_usd": null,
+          "error": "no fixture quote",
+          "outcome": "unknown",
+          "score": "unscored",
+          "reading_id": "10a9eeb940590ded",
+          "horizon": "h24"
+        },
+        "h72": {
+          "observed_at": "2026-12-05T12:00:00Z",
+          "observed_age_hours": "84.00",
+          "price_usd": null,
+          "reserve_usd": null,
+          "error": "no fixture quote",
+          "outcome": "unknown",
+          "score": "unscored",
+          "reading_id": "10a9eeb940590ded",
+          "horizon": "h72"
+        }
+      }
+    }
+  ]
+}

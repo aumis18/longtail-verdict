@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.eggs/
+out/
+.env
+.env.*
+!.env.example
+.xava_spend.json
+dist/
+build/
+
+# Live probes and raw response bodies. Can be large and must stay off the remote.
+runs/live/
